@@ -23,7 +23,31 @@ header{
     grid-area: hd;
     background-color: antiquewhite;
     border-radius: 10px;
-   
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-left: 30px;
+    padding-right: 30px;
+
+
+}
+
+.bild{ 
+    background-image: url(../img/Logga.png);
+    height: 90%;
+    width: 20%;
+    background-size: contain;
+    background-repeat: no-repeat;
+
+
+ 
+}
+
+.namn{
+    font-size: 7rem;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
 
 }
 
@@ -39,13 +63,31 @@ header{
 
 }
 
-
-
 section{
     grid-area: sec;
-    background-color: blue;
+    border-color: rgba(255, 107, 129, 1);
+    background-color: antiquewhite;
     border-radius:  20px;
+    padding: 20px;
+    display: flex;
+    border-style: dotted;
+    border-width: 10px;
+    flex-direction: column;
     
+
+}
+
+.titel{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: xx-large;
+    
+
+}
+
+.viar{
+
+    margin-top: 20px;
+    font-size: 1.2rem;
 
 }
 
@@ -58,6 +100,7 @@ section{
     justify-content: space-between;
     gap: 0px;
     padding: 20px ;  
+    
 }
 
 a{
@@ -83,9 +126,6 @@ a:hover{
     
 }
     
-    
-
-
 #smaker{
     background-color: rgb(234, 239, 176);
     height: 9%;
@@ -151,8 +191,6 @@ h1{
 
 }
 
-
-
 #sett, #stva, #stre{
     border-style: solid;
     border-width: thick;
@@ -165,8 +203,6 @@ h1{
 
 
 }
-
-
 
 #radtva{
     background-color: rgb(234, 239, 176);
@@ -228,4 +264,114 @@ h1{
     
 
 
+}
+
+#lodan2{
+    display: grid;
+    height: 200vh;
+
+    row-gap: 25px;
+
+    grid-template-areas: 
+    'he he he'   
+    'as sec as1'
+    'as div as1';
+
+    grid-template-columns: 10fr 80% 10fr  ;
+    grid-template-rows: 30vh 60vh 4fr ;
+}
+
+#header2{
+    grid-area: he;
+    background-color: antiquewhite;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-left: 30px;
+    padding-right: 30px;
+
+}
+
+.bild2{
+    background-image: url(../img/Logga.png);
+    height: 90%;
+    width: 20%;
+    background-size: contain;
+    background-repeat: no-repeat;
+
+}
+
+.namn2{
+    font-size: 7rem;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+
+
+
+}
+
+#meny2{
+    grid-area: div;
+    background-color: rgba(255, 107, 129, 1);
+    border-radius:  20px;
+    display: flex; 
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0px;
+    padding: 20px ;  
+    
+}
+
+a2{
+    background-color: rgb(234, 239, 176);
+    color: black;
+    height: 7%;
+    width: 32%;
+    border-radius:  20px;
+    text-align: center;
+    text-decoration: none;
+    font-size: xx-large;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+
+}
+
+a2:hover{
+    cursor: pointer;
+    color: blue;
+    
+}
+
+#karta{
+    background-color: rgb(234, 239, 176);
+    height: 9%;
+    width: 32%;
+    border-radius:  20px 20px 0px 0px;
+    margin-bottom: 0px;
+    font-size: xx-large;
+    font-weight: bold;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h2{
+    background-color: rgb(234, 239, 176);
+    width: 100%;
+    height: 90%;
+    border-radius:  20px 0px 20px 20px;
+    margin-top: 0px;
+    padding-left: 20px;
+    padding-right: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: evenly spaced;
+    row-gap: 20px;
 }
